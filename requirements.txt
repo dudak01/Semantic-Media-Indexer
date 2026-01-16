@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-learn
+sentence-transformers
+faiss-cpu
+cinemagoer
+mutagen
+ffmpeg-python

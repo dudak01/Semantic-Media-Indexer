@@ -1,0 +1,142 @@
+[
+  {
+    "text": "Matrix Matrix.mp4",
+    "payload": {
+      "file_path": "test_media\\Matrix.mp4",
+      "technical": {
+        "file_type": "video",
+        "file_path": "test_media\\Matrix.mp4",
+        "status": "success",
+        "duration_seconds": 8295.42042,
+        "size_bytes": 541633374,
+        "bit_rate": 522344,
+        "video_codec": "h264",
+        "width": 720,
+        "height": 304
+      },
+      "enrichment": {},
+      "extracted_title": "Matrix"
+    }
+  },
+  {
+    "text": "Terminator Genezis Terminator.Genezis.mp4",
+    "payload": {
+      "file_path": "test_media\\Terminator.Genezis.mp4",
+      "technical": {
+        "file_type": "video",
+        "file_path": "test_media\\Terminator.Genezis.mp4",
+        "status": "success",
+        "duration_seconds": 7543.043043,
+        "size_bytes": 413773792,
+        "bit_rate": 438840,
+        "video_codec": "h264",
+        "width": 720,
+        "height": 304
+      },
+      "enrichment": {},
+      "extracted_title": "Terminator Genezis"
+    }
+  },
+  {
+    "text": "TheIncredibles TheIncredibles.2004.mp4",
+    "payload": {
+      "file_path": "test_media\\TheIncredibles.2004.mp4",
+      "technical": {
+        "file_type": "video",
+        "file_path": "test_media\\TheIncredibles.2004.mp4",
+        "status": "success",
+        "duration_seconds": 6490.338578,
+        "size_bytes": 350313443,
+        "bit_rate": 431796,
+        "video_codec": "h264",
+        "width": 640,
+        "height": 272
+      },
+      "enrichment": {},
+      "extracted_title": "TheIncredibles"
+    }
+  },
+  {
+    "text": "Документ DOCX Документ DOCX.mp4",
+    "payload": {
+      "file_path": "test_media\\Документ DOCX.mp4",
+      "technical": {
+        "file_type": "video",
+        "file_path": "test_media\\Документ DOCX.mp4",
+        "status": "error",
+        "error": "ffprobe error (see stderr output for detail)"
+      },
+      "enrichment": {},
+      "extracted_title": "Документ DOCX"
+    }
+  },
+  {
+    "text": "Britney Spears   Criminal Britney Spears - Criminal.mp3",
+    "payload": {
+      "file_path": "test_media\\Britney Spears - Criminal.mp3",
+      "technical": {
+        "file_type": "audio",
+        "file_path": "test_media\\Britney Spears - Criminal.mp3",
+        "status": "success",
+        "duration_seconds": 225.14068,
+        "size_bytes": 9013333,
+        "bit_rate": 320273,
+        "audio_codec": "mp3",
+        "sample_rate": 44100
+      },
+      "enrichment": {
+        "tags": {
+          "TIT2": "Criminal (Sefon.me)",
+          "TPE1": "Britney Spears"
+        }
+      },
+      "extracted_title": "Britney Spears   Criminal"
+    }
+  },
+  {
+    "text": "Numb Numb.mp3",
+    "payload": {
+      "file_path": "test_media\\Numb.mp3",
+      "technical": {
+        "file_type": "audio",
+        "file_path": "test_media\\Numb.mp3",
+        "status": "success",
+        "duration_seconds": 187.52,
+        "size_bytes": 7525275,
+        "bit_rate": 321044,
+        "audio_codec": "mp3",
+        "sample_rate": 44100
+      },
+      "enrichment": {
+        "tags": {
+          "TIT2": "Numb (Sefon.me)",
+          "TPE1": "Linkin Park"
+        }
+      },
+      "extracted_title": "Numb"
+    }
+  },
+  {
+    "text": "Хабиб   Ягода Малинка Хабиб - Ягода Малинка.mp3",
+    "payload": {
+      "file_path": "test_media\\Хабиб - Ягода Малинка.mp3",
+      "technical": {
+        "file_type": "audio",
+        "file_path": "test_media\\Хабиб - Ягода Малинка.mp3",
+        "status": "success",
+        "duration_seconds": 147.931425,
+        "size_bytes": 5921353,
+        "bit_rate": 320221,
+        "audio_codec": "mp3",
+        "sample_rate": 44100
+      },
+      "enrichment": {
+        "tags": {
+          "TIT2": "Ягода Малинка (Sefon.Pro)",
+          "TPE1": "Хабиб"
+        }
+      },
+      "extracted_title": "Хабиб   Ягода Малинка"
+    }
+  }
+]
